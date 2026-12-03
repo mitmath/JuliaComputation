@@ -103,8 +103,8 @@ Dates follow the [MIT Registrar calendar](https://registrar.mit.edu/calendar/cur
 | 17 | W | Nov 4 | Nathan Zhu | [Ball Trajectories in Baseball](notebooks/baseball.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/baseball.html)) |
 | 18 | M | Nov 9 | Angelina Ning |  |
 |  | W | Nov 11 |  | Veterans Day - holiday |
-| 19 | M | Nov 16 | Raffaele Ferrari | [Introduction to atmospheric radiation budget](notebooks/radiative_balance.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/radiative_balance.html)) |
-| 20 | W | Nov 18 | Raffaele Ferrari | Introduction to atmospheric dynamics using Oceananigan |
+| 19 | M | Nov 16 | Raffaele Ferrari | [Introduction to atmospheric radiation budget](notebooks/radiative_balance.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/radiative_balance.html)); [radiation code and tutorial](#november-16-atmospheric-radiation--raffaele-ferrari) |
+| 20 | W | Nov 18 | Raffaele Ferrari | [Introduction to atmospheric dynamics using Oceananigans](#november-18-atmospheric-dynamics-and-climate-science-notebooks) |
 | 21 | M | Nov 23 | Mary Feliz, Drew Hussar | End-of-semester presentation |
 | 21 | M | Nov 23 | An Dinh | End-of-semester presentation |
 | 21 | M | Nov 23 | Maxwell Zhou | End-of-semester presentation |
@@ -216,6 +216,21 @@ This notebook expects accompanying `team_data.csv` and `game_data.csv` files.
 - **Pluto notebook:** [Ball Trajectories in Baseball](notebooks/baseball.jl)
 - **Static HTML:** [Read the notebook with rendered results](https://mitmath.github.io/JuliaComputation/notebooks/baseball.html). Open the Pluto notebook in Julia to rerun the calculations.
 - **Demo video:** The introductory video was not supplied. If available, place `baseball_demo.mp4` beside the notebook to include it.
+
+## November 16: Atmospheric radiation — Raffaele Ferrari
+
+- **Class notebook:** [Introduction to atmospheric radiation budget](notebooks/radiative_balance.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/radiative_balance.html)).
+- **Radiation code:** [RRTMGP.jl](https://github.com/CliMA/RRTMGP.jl).
+- **Tutorial:** [Manabe radiative-convective equilibrium](https://clima.github.io/RRTMGP.jl/stable/tutorials/manabe_rce/) ([Julia source](https://github.com/CliMA/RRTMGP.jl/blob/main/docs/tutorials/manabe_rce.jl)).
+- **Background:** [A Nobel-winning calculation, runnable in minutes: RRTMGP.jl](https://clima.caltech.edu/2026/08/19/a-nobel-winning-calculation-runnable-in-minutes-rrtmgp-jl/).
+
+## November 18: Atmospheric dynamics and climate science notebooks
+
+Climate science materials shared by Xin Kai Lee:
+
+- **Notebook collection:** [ComputationalThinkingforClimate.jl](https://github.com/NumericalEarth/ComputationalThinkingforClimate.jl).
+- **Numerical fluid dynamics:** [numerical_fluid_dynamics.jl](https://github.com/NumericalEarth/ComputationalThinkingforClimate.jl/blob/main/numerical_fluid_dynamics.jl).
+- **Oceananigans near-global demo:** [oceananigans_near_global_demo.jl](https://github.com/NumericalEarth/ComputationalThinkingforClimate.jl/blob/main/oceananigans_near_global_demo.jl).
 
 ## Previous Offering
 
