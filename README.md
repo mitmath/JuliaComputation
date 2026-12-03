@@ -105,15 +105,14 @@ Dates follow the [MIT Registrar calendar](https://registrar.mit.edu/calendar/cur
 |  | W | Nov 11 |  | Veterans Day - holiday |
 | 19 | M | Nov 16 | Raffaele Ferrari | [Introduction to atmospheric radiation budget](notebooks/radiative_balance.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/radiative_balance.html)); [radiation code and tutorial](#november-16-atmospheric-radiation--raffaele-ferrari) |
 | 20 | W | Nov 18 | Raffaele Ferrari | [Introduction to atmospheric dynamics using Oceananigans](#november-18-atmospheric-dynamics-and-climate-science-notebooks) |
-| 21 | M | Nov 23 | Mary Feliz, Drew Hussar | End-of-semester presentation |
-| 21 | M | Nov 23 | An Dinh | End-of-semester presentation |
+| 21 | M | Nov 23 | Mary Feliz, Drew Hussar | [How phase gives an image its shape](notebooks/phase_image_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/phase_image_final.html)) |
 | 21 | M | Nov 23 | Maxwell Zhou | End-of-semester presentation |
 | 21 | M | Nov 23 |  | Open presentation slot |
 |  | W | Nov 25 |  | Class canceled for Thanksgiving |
 | 22 | M | Nov 30 | Thomas Shoales | End-of-semester presentation |
 | 22 | M | Nov 30 | Maximo Del Pino | End-of-semester presentation |
 | 22 | M | Nov 30 | Logan Reich | End-of-semester presentation |
-| 22 | M | Nov 30 |  | Open presentation slot |
+| 22 | M | Nov 30 | An Dinh | [Beyond TCP: Why do we need different internet protocols?](notebooks/beyond_tcp_final.jl) |
 | 23 | W | Dec 2 | Krishna Parvataneni | End-of-semester presentation |
 | 23 | W | Dec 2 | Kathleen Zhang | End-of-semester presentation |
 | 23 | W | Dec 2 | Nathan Zhu | End-of-semester presentation |
@@ -231,6 +230,15 @@ Climate science materials shared by Xin Kai Lee:
 - **Notebook collection:** [ComputationalThinkingforClimate.jl](https://github.com/NumericalEarth/ComputationalThinkingforClimate.jl).
 - **Numerical fluid dynamics:** [numerical_fluid_dynamics.jl](https://github.com/NumericalEarth/ComputationalThinkingforClimate.jl/blob/main/numerical_fluid_dynamics.jl).
 - **Oceananigans near-global demo:** [oceananigans_near_global_demo.jl](https://github.com/NumericalEarth/ComputationalThinkingforClimate.jl/blob/main/oceananigans_near_global_demo.jl).
+
+## November 23: How phase gives an image its shape — Mary Feliz and Drew Hussar
+
+- **Second-presentation notebook:** [How phase gives an image its shape](notebooks/phase_image_final.jl).
+- **Static HTML:** [Read the notebook with rendered results](https://mitmath.github.io/JuliaComputation/notebooks/phase_image_final.html). This is Mary and Drew's submitted snapshot; open the Pluto notebook in Julia to change controls and rerun the calculations.
+
+## November 30: Beyond TCP — An Dinh
+
+- **Second-presentation notebook:** [Beyond TCP: Why do we need different internet protocols?](notebooks/beyond_tcp_final.jl).
 
 ## Previous Offering
 
