@@ -88,7 +88,7 @@ Dates follow the [MIT Registrar calendar](https://registrar.mit.edu/calendar/cur
 |  | M | Oct 12 |  | Indigenous Peoples Day - holiday |
 | 10 | T | Oct 13 | Maxwell Zhou | [The Hodgkin–Huxley model and Evans function](notebooks/presentation_1.jl); Monday schedule of classes |
 | 10 | T | Oct 13 | Laura Lerebours |  |
-| 11 | W | Oct 14 | Michelle Chen | Finding Invisbile Planets with Gravity |
+| 11 | W | Oct 14 | Michelle Chen | [Finding Invisible Planets with Gravity](notebooks/finding_invisible_planets.jl) |
 | 11 | W | Oct 14 | Logan Reich | [General Circulation Models](notebooks/GCM_presentation_v2_fixed.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/GCM_presentation_v2_fixed.html)) |
 | 12 | M | Oct 19 | Kathleen Zhang, Krishna Parvataneni | [Stochastic Volatility: Black–Scholes, Heston, and Rough Bergomi](notebooks/options-pricing-lecture.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/options-pricing-lecture.html)) |
 | 12 | M | Oct 19 | Favio Lesnjak | [Kepler: Harmony to Chaos](notebooks/Favio_project.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/Favio_project.html)) |
@@ -101,27 +101,27 @@ Dates follow the [MIT Registrar calendar](https://registrar.mit.edu/calendar/cur
 | 16 | M | Nov 2 | Maximo Del Pino | [Why Creditors Accept Less](notebooks/Why_Creditors_Accept_Less.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/Why_Creditors_Accept_Less.html)) |
 | 17 | W | Nov 4 | Jon Ebataleye | [Echo State Networks](notebooks/echo_state_networks.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/echo_state_networks.html)) |
 | 17 | W | Nov 4 | Nathan Zhu | [Ball Trajectories in Baseball](notebooks/baseball.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/baseball.html)) |
-| 18 | M | Nov 9 | Angelina Ning |  |
+| 18 | M | Nov 9 | Angelina Ning | [Infectious Disease Models](notebooks/infectious_disease_models.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/infectious_disease_models.html)) |
 |  | W | Nov 11 |  | Veterans Day - holiday |
 | 19 | M | Nov 16 | Raffaele Ferrari | [Introduction to atmospheric radiation budget](notebooks/radiative_balance.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/radiative_balance.html)); [radiation code and tutorial](#november-16-atmospheric-radiation--raffaele-ferrari) |
 | 20 | W | Nov 18 | Raffaele Ferrari | [Introduction to atmospheric dynamics using Oceananigans](#november-18-atmospheric-dynamics-and-climate-science-notebooks) |
 | 21 | M | Nov 23 | Mary Feliz, Drew Hussar | [How phase gives an image its shape](notebooks/phase_image_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/phase_image_final.html)) |
-| 21 | M | Nov 23 | Maxwell Zhou | End-of-semester presentation |
+| 21 | M | Nov 23 | Maxwell Zhou | [The Hodgkin–Huxley equations](notebooks/maxwell_final/Presentation_2_FINAL.jl) ([notebook and media ZIP](notebooks/maxwell_final.zip)) |
 | 21 | M | Nov 23 |  | Open presentation slot |
 |  | W | Nov 25 |  | Class canceled for Thanksgiving |
-| 22 | M | Nov 30 | Thomas Shoales | End-of-semester presentation |
-| 22 | M | Nov 30 | Maximo Del Pino | End-of-semester presentation |
+| 22 | M | Nov 30 | Thomas Shoales | [Random Walks and Diffusion](notebooks/random_walk_diffusion_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/random_walk_diffusion_final.html)) |
+| 22 | M | Nov 30 | Maximo Del Pino | [When Uncertainty Stops Helping: MLB Opt-Out Clauses](notebooks/mlb_opt_out_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/mlb_opt_out_final.html)) |
 | 22 | M | Nov 30 | Logan Reich | [Explanation of Ice-Albedo Feedback Loop](notebooks/ice_albedo_feedback.jl) |
 | 22 | M | Nov 30 | An Dinh | [Beyond TCP: Why do we need different internet protocols?](notebooks/beyond_tcp_final.jl) |
 | 23 | W | Dec 2 | Krishna Parvataneni | [Correlation in Heston and rough Bergomi](notebooks/when_weighting_changes_correlation_final.jl) |
 | 23 | W | Dec 2 | Kathleen Zhang | [Simulating Rough Volatility](notebooks/rough_volatility_simulation_final.jl) |
-| 23 | W | Dec 2 | Nathan Zhu | End-of-semester presentation |
-| 23 | W | Dec 2 | Lexcea King, Yusef Hosein | End-of-semester presentation |
-| 24 | M | Dec 7 | Jon Ebataleye, Jhanny Jimenez | End-of-semester presentation |
-| 24 | M | Dec 7 | Michelle Chen | End-of-semester presentation |
-| 24 | M | Dec 7 | Rochelle Griffith | End-of-semester presentation |
-| 24 | M | Dec 7 | Angelina Ning | End-of-semester presentation |
-| 24 | M | Dec 7 | Favio Lesnjak | End-of-semester presentation |
+| 23 | W | Dec 2 | Nathan Zhu | [The Physics of Pitching: Magnus Force and Spin](notebooks/baseball_final.jl) |
+| 23 | W | Dec 2 | Lexcea King, Yusef Hosein | [Is That My Hand? Part 2](notebooks/is_that_my_hand_final.jl) |
+| 24 | M | Dec 7 | Jon Ebataleye, Jhanny Jimenez | [Where Does an Echo State Network Keep Its Memory?](notebooks/esn_memory_final.jl) |
+| 24 | M | Dec 7 | Michelle Chen | [Why does a distant star suddenly get brighter?](notebooks/star_brightening_final.jl) |
+| 24 | M | Dec 7 | Rochelle Griffith | [Ocean field notes: when do two eddies become one?](notebooks/eddy_merger_final.jl) |
+| 24 | M | Dec 7 | Angelina Ning | [Modeling the Transmission of HIV](notebooks/modeling_hiv.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/modeling_hiv.html)) |
+| 24 | M | Dec 7 | Favio Lesnjak | [Kepler: Harmony to Chaos — revised presentation](notebooks/Favio_project_final.jl) |
 | 25 | W | Dec 9 |  | Class party |
 
 ## Lecture 1: Communicate with Computation
