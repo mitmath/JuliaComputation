@@ -74,6 +74,8 @@ will be generated automatically.
 
 Dates follow the [MIT Registrar calendar](https://registrar.mit.edu/calendar/current-key-dates).
 
+Student talks from **October 13–November 9** are first presentations. Talks from **November 23–December 7** are final project presentations. [Browse the final project notebooks](#final-project-notebooks).
+
 | # | Day | Date | Lecturer | Note |
 |---|---|---|---|---|
 | 1 | W | Sep 9 | Edelman |  |
@@ -106,23 +108,45 @@ Dates follow the [MIT Registrar calendar](https://registrar.mit.edu/calendar/cur
 | 19 | M | Nov 16 | Raffaele Ferrari | [Introduction to atmospheric radiation budget](notebooks/radiative_balance.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/radiative_balance.html)); [radiation code and tutorial](#november-16-atmospheric-radiation--raffaele-ferrari) |
 | 20 | W | Nov 18 | Raffaele Ferrari | [Introduction to atmospheric dynamics using Oceananigans](#november-18-atmospheric-dynamics-and-climate-science-notebooks) |
 | 21 | M | Nov 23 | Mary Feliz, Drew Hussar | [How phase gives an image its shape](notebooks/phase_image_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/phase_image_final.html)) |
-| 21 | M | Nov 23 | Maxwell Zhou | [The Hodgkin–Huxley equations](notebooks/maxwell_final/Presentation_2_FINAL.jl) ([notebook and media ZIP](notebooks/maxwell_final.zip)) |
+| 21 | M | Nov 23 | Maxwell Zhou | [The Hodgkin–Huxley equations](notebooks/maxwell_final/Presentation_2_FINAL.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/maxwell_final/Presentation_2_FINAL.html)) ([notebook and media ZIP](notebooks/maxwell_final.zip)) |
 | 21 | M | Nov 23 |  | Open presentation slot |
 |  | W | Nov 25 |  | Class canceled for Thanksgiving |
 | 22 | M | Nov 30 | Thomas Shoales | [Random Walks and Diffusion](notebooks/random_walk_diffusion_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/random_walk_diffusion_final.html)) |
 | 22 | M | Nov 30 | Maximo Del Pino | [When Uncertainty Stops Helping: MLB Opt-Out Clauses](notebooks/mlb_opt_out_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/mlb_opt_out_final.html)) |
-| 22 | M | Nov 30 | Logan Reich | [Explanation of Ice-Albedo Feedback Loop](notebooks/ice_albedo_feedback.jl) |
-| 22 | M | Nov 30 | An Dinh | [Beyond TCP: Why do we need different internet protocols?](notebooks/beyond_tcp_final.jl) |
-| 23 | W | Dec 2 | Krishna Parvataneni | [Correlation in Heston and rough Bergomi](notebooks/when_weighting_changes_correlation_final.jl) |
-| 23 | W | Dec 2 | Kathleen Zhang | [Simulating Rough Volatility](notebooks/rough_volatility_simulation_final.jl) |
-| 23 | W | Dec 2 | Nathan Zhu | [The Physics of Pitching: Magnus Force and Spin](notebooks/baseball_final.jl) |
-| 23 | W | Dec 2 | Lexcea King, Yusef Hosein | [Is That My Hand? Part 2](notebooks/is_that_my_hand_final.jl) |
-| 24 | M | Dec 7 | Jon Ebataleye, Jhanny Jimenez | [Where Does an Echo State Network Keep Its Memory?](notebooks/esn_memory_final.jl) |
-| 24 | M | Dec 7 | Michelle Chen | [Why does a distant star suddenly get brighter?](notebooks/star_brightening_final.jl) |
-| 24 | M | Dec 7 | Rochelle Griffith | [Ocean field notes: when do two eddies become one?](notebooks/eddy_merger_final.jl) |
+| 22 | M | Nov 30 | Logan Reich | [Explanation of Ice-Albedo Feedback Loop](notebooks/ice_albedo_feedback.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/ice_albedo_feedback.html)) |
+| 22 | M | Nov 30 | An Dinh | [Beyond TCP: Why do we need different internet protocols?](notebooks/beyond_tcp_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/beyond_tcp_final.html)) |
+| 23 | W | Dec 2 | Krishna Parvataneni | [Correlation in Heston and rough Bergomi](notebooks/when_weighting_changes_correlation_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/when_weighting_changes_correlation_final.html)) |
+| 23 | W | Dec 2 | Kathleen Zhang | [Simulating Rough Volatility](notebooks/rough_volatility_simulation_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/rough_volatility_simulation_final.html)) |
+| 23 | W | Dec 2 | Nathan Zhu | [The Physics of Pitching: Magnus Force and Spin](notebooks/baseball_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/baseball_final.html)) |
+| 23 | W | Dec 2 | Lexcea King, Yusef Hosein | [Is That My Hand? Part 2](notebooks/is_that_my_hand_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/is_that_my_hand_final.html)) |
+| 24 | M | Dec 7 | Jon Ebataleye, Jhanny Jimenez | [Where Does an Echo State Network Keep Its Memory?](notebooks/esn_memory_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/esn_memory_final.html)) |
+| 24 | M | Dec 7 | Michelle Chen | [Why does a distant star suddenly get brighter?](notebooks/star_brightening_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/star_brightening_final.html)) |
+| 24 | M | Dec 7 | Rochelle Griffith | [Ocean field notes: when do two eddies become one?](notebooks/eddy_merger_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/eddy_merger_final.html)) |
 | 24 | M | Dec 7 | Angelina Ning | [Modeling the Transmission of HIV](notebooks/modeling_hiv.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/modeling_hiv.html)) |
-| 24 | M | Dec 7 | Favio Lesnjak | [Kepler: Harmony to Chaos — revised presentation](notebooks/Favio_project_final.jl) |
+| 24 | M | Dec 7 | Favio Lesnjak | [Kepler: Harmony to Chaos — revised presentation](notebooks/Favio_project_final.jl) ([static HTML](https://mitmath.github.io/JuliaComputation/notebooks/Favio_project_final.html)) |
 | 25 | W | Dec 9 |  | Class party |
+
+## Final project notebooks
+
+Read the completed presentations below as static HTML snapshots with rendered results. Download the Julia source to run a notebook and change its parameters. Joint presentations are listed together.
+
+| Student(s) | Final project — static HTML | Julia source |
+|---|---|---|
+| Mary Feliz, Drew Hussar | [How phase gives an image its shape](https://mitmath.github.io/JuliaComputation/notebooks/phase_image_final.html) | [Julia source](notebooks/phase_image_final.jl) |
+| Maxwell Zhou | [The Hodgkin–Huxley equations](https://mitmath.github.io/JuliaComputation/notebooks/maxwell_final/Presentation_2_FINAL.html) | [Julia source](notebooks/maxwell_final/Presentation_2_FINAL.jl) |
+| Thomas Shoales | [Random Walks and Diffusion](https://mitmath.github.io/JuliaComputation/notebooks/random_walk_diffusion_final.html) | [Julia source](notebooks/random_walk_diffusion_final.jl) |
+| Maximo Del Pino | [When Uncertainty Stops Helping: MLB Opt-Out Clauses](https://mitmath.github.io/JuliaComputation/notebooks/mlb_opt_out_final.html) | [Julia source](notebooks/mlb_opt_out_final.jl) |
+| Logan Reich | [Explanation of Ice-Albedo Feedback Loop](https://mitmath.github.io/JuliaComputation/notebooks/ice_albedo_feedback.html) | [Julia source](notebooks/ice_albedo_feedback.jl) |
+| An Dinh | [Beyond TCP: Why do we need different internet protocols?](https://mitmath.github.io/JuliaComputation/notebooks/beyond_tcp_final.html) | [Julia source](notebooks/beyond_tcp_final.jl) |
+| Krishna Parvataneni | [Correlation in Heston and rough Bergomi](https://mitmath.github.io/JuliaComputation/notebooks/when_weighting_changes_correlation_final.html) | [Julia source](notebooks/when_weighting_changes_correlation_final.jl) |
+| Kathleen Zhang | [Simulating Rough Volatility](https://mitmath.github.io/JuliaComputation/notebooks/rough_volatility_simulation_final.html) | [Julia source](notebooks/rough_volatility_simulation_final.jl) |
+| Nathan Zhu | [The Physics of Pitching: Magnus Force and Spin](https://mitmath.github.io/JuliaComputation/notebooks/baseball_final.html) | [Julia source](notebooks/baseball_final.jl) |
+| Lexcea King, Yusef Hosein | [Is That My Hand? Part 2](https://mitmath.github.io/JuliaComputation/notebooks/is_that_my_hand_final.html) | [Julia source](notebooks/is_that_my_hand_final.jl) |
+| Jon Ebataleye, Jhanny Jimenez | [Where Does an Echo State Network Keep Its Memory?](https://mitmath.github.io/JuliaComputation/notebooks/esn_memory_final.html) | [Julia source](notebooks/esn_memory_final.jl) |
+| Michelle Chen | [Why does a distant star suddenly get brighter?](https://mitmath.github.io/JuliaComputation/notebooks/star_brightening_final.html) | [Julia source](notebooks/star_brightening_final.jl) |
+| Rochelle Griffith | [Ocean field notes: when do two eddies become one?](https://mitmath.github.io/JuliaComputation/notebooks/eddy_merger_final.html) | [Julia source](notebooks/eddy_merger_final.jl) |
+| Angelina Ning | [Modeling the Transmission of HIV](https://mitmath.github.io/JuliaComputation/notebooks/modeling_hiv.html) | [Julia source](notebooks/modeling_hiv.jl) |
+| Favio Lesnjak | [Kepler: Harmony to Chaos — revised presentation](https://mitmath.github.io/JuliaComputation/notebooks/Favio_project_final.html) | [Julia source](notebooks/Favio_project_final.jl) |
 
 ## Lecture 1: Communicate with Computation
 

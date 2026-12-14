@@ -187,8 +187,6 @@ end
 md"""
 ## 2. The Circular Restricted 3-Body Problem (CR3BP)
 
-What happens if we add a second large mass, like the Moon orbiting the Earth?
-
 In the late 19th century, **Henri Poincaré** proved that once a third gravitational mass is added, **no general algebraic formula exists** to solve the system. It becomes non-integrable and fundamentally **chaotic**.
 
 To model a satellite navigating between Earth and the Moon, we use the **Restricted 3-Body Problem**:
@@ -214,7 +212,7 @@ md"""
 
 To simplify the math, we look at the system from a rotating reference frame, a coordinate grid that spins with the Earth and Moon. In this frame, **Earth and Moon stay permanently fixed on the x-axis.**
 
-Because our map is spinning, Newton's laws require us to add two "fictitious" forces: **Centrifugal Force** (pushing outward) and **Coriolis Force** (curving moving paths).
+Because our map is spinning counterclockwise (CCW), Newton's laws require us to add two "fictitious" forces: **Centrifugal Force** (pushing outward +x) and **Coriolis Force** (curving moving paths with true +y) in a CCW spin.
 
 Here are the equations of motion governing the satellite's acceleration ($\ddot{x}, \ddot{y}$):
 
@@ -223,11 +221,40 @@ $$\ddot{x} = \underbrace{2\dot{y}}_{\text{Coriolis}} + \underbrace{x}_{\text{Cen
 $$\ddot{y} = \underbrace{-2\dot{x}}_{\text{Coriolis}} + \underbrace{y}_{\text{Centrifugal}} - \underbrace{\frac{(1-\mu)y}{r_1^3}}_{\text{Earth's Gravity}} - \underbrace{\frac{\mu y}{r_2^3}}_{\text{Moon's Gravity}}$$
 
 
-*   **$\mu$ (Mass Ratio):** $\mu = \frac{M_2}{M_1 + M_2} \approx 0.01215$ for the Earth-Moon system.
+*   **$\mu$ (Mass Ratio):** $\mu = \frac{M_2}{M_1 + M_2} \approx 0.01215$ for the Earth-Moon system from center of mass origin.
 *   **Gravity Terms ($r_1, r_2$):** Standard inverse-square pull toward Earth ($r_1$) and Moon ($r_2$).
 *   **Centrifugal Terms ($+x, +y$):** The outward force caused by being on a spinning coordinate system.
 *   **Coriolis Terms ($2\dot{y}, -2\dot{x}$):** Curving forces that act on velocity ($\dot{x}, \dot{y}$). As the satellite moves across the spinning map, its path appears to bend naturally.
 """
+
+# ╔═╡ 56f68df1-1092-4868-8338-69232230c0e3
+p_3body_setup = let
+    # Mass ratio for Earth-Moon system
+    μ_val = 0.01215
+
+    # Initial Satellite Position [x, y]
+    sat_pos = [0.2, 0.0]
+
+    # Empty Rotating Frame Grid
+    plt = plot(
+        aspect_ratio=:equal,
+        title="Restricted 3-Body Rotating Frame",
+        xlabel="X Rotating Frame",
+        ylabel="Y Rotating Frame",
+        xlims=(-1.2, 1.8),
+        ylims=(-1.2, 1.2),
+        grid=true
+    )
+
+    # Fixed Primary Bodies
+    scatter!(plt, [-μ_val], [0], ms=9, color=:blue, label="Earth")
+    scatter!(plt, [1 - μ_val], [0], ms=5, color=:gray, label="Moon")
+
+    # Satellite Position (t = 0)
+    scatter!(plt, [sat_pos[1]], [sat_pos[2]], ms=7, color=:green, marker=:star, label="Satellite (t=0)")
+
+    plt
+end
 
 # ╔═╡ 6a18d1c3-bf9d-401e-9af5-777459408f4e
 md"""
@@ -294,7 +321,7 @@ begin
 
     # Plot trajectory line
     p_3body = plot(
-        sol, vars=(1, 2), 
+        sol, idxs=(1, 2), 
         label="Flight Path", 
         lw=1.8, 
         color=:crimson,
@@ -322,11 +349,37 @@ end
 
 # ╔═╡ e3185dda-057f-49a5-9ec3-6dbe056f3a12
 md"""
-## 3. What to Notice in the Plot
+## What to Notice in the Plot
 
 1. **At ``v_y = 2.50``:** The satellite remains bound in Earth's gravitational neighborhood, completing a wide, predictable loop.
 2. **At ``v_y = 2.53``:** A tiny speed increase ($1.2\%$) allows the satellite to reach the Moon's sphere of influence. The Moon's gravity catches it, slingshotting it into deep space ($x > 1.3$).
 3. **Conclusion:** This extreme sensitivity shows the chaotic physical system.
+"""
+
+# ╔═╡ bfcfcc44-13ad-48ab-97be-2c76baf8f346
+md"""
+### Effective Potential & Lagrange Points
+
+Grouping all position-dependent terms in the rotating-frame equations centrifugal acceleration plus Earth's and the Moon's gravity defines the **Effective Potential** $U_{\text{eff}}(x, y)$:
+
+$$U_{\text{eff}}(x, y) = -\frac{1}{2}(x^2 + y^2) - \frac{1-\mu}{r_1} - \frac{\mu}{r_2}$$
+
+Rewriting the equations of motion in terms of $U_{\text{eff}}$ shows that acceleration (minus Coriolis) is simply the downhill gradient of this energy surface:
+
+$$\ddot{x} - 2\dot{y} = -\frac{\partial U_{\text{eff}}}{\partial x}, \qquad \ddot{y} + 2\dot{x} = -\frac{\partial U_{\text{eff}}}{\partial y}$$
+
+To find equilibrium parking spots where a satellite remains stationary ($\dot{x} = \dot{y} = 0$ and $\ddot{x} = \ddot{y} = 0$), the Coriolis terms vanish and both partial derivatives must equal zero simultaneously:
+
+$$\frac{\partial U_{\text{eff}}}{\partial x} = -x + \frac{(1-\mu)(x + \mu)}{r_1^3} + \frac{\mu(x - 1 + \mu)}{r_2^3} = 0$$
+
+$$\frac{\partial U_{\text{eff}}}{\partial y} = -y + \frac{(1-\mu)y}{r_1^3} + \frac{\mu y}{r_2^3} = 0$$
+
+Solving both equations together yields the **5 Lagrange points**:
+
+| Lagrange Points | $x$-Slice ($\partial U_{\text{eff}}/\partial x = 0$) | $y$-Slice ($\partial U_{\text{eff}}/\partial y = 0$) | 3D Landscape Shape |
+| :--- | :--- | :--- | :--- |
+| **$L_1, L_2, L_3$** | Local Max (ridge peak) | Local Min (valley floor) | **Saddle Point** (unstable pass) |
+| **$L_4, L_5$** | Local Max (hilltop) | Local Max (hilltop) | **True Peak** (Coriolis-stabilized) |
 """
 
 # ╔═╡ eb7ecf2b-ff46-4b66-ba4c-2c3c50eb98fc
@@ -3566,7 +3619,7 @@ uuid = "23338594-aafe-5451-b93e-139f81909106"
 """
 
 # ╔═╡ Cell order:
-# ╠═8133becf-ba10-4326-b8cd-f0f969233d4d
+# ╟─8133becf-ba10-4326-b8cd-f0f969233d4d
 # ╟─8bdc1f80-cb2a-11f1-a097-b1d10cb7a20f
 # ╟─5ce51b77-a248-4d74-8b6f-cedd14625629
 # ╟─5c658517-ce1e-4781-b6d4-ce132f3d3d80
@@ -3577,11 +3630,13 @@ uuid = "23338594-aafe-5451-b93e-139f81909106"
 # ╟─081281ea-a07b-446b-b4ba-be3705685660
 # ╟─032c7727-89f9-4a11-b448-555d011ab5f7
 # ╟─89cd9de5-7014-480b-807a-c67ec0df827e
-# ╠═0c200f65-733a-4ec3-a1c6-d7d4ec7c0414
+# ╟─0c200f65-733a-4ec3-a1c6-d7d4ec7c0414
+# ╟─56f68df1-1092-4868-8338-69232230c0e3
 # ╟─6a18d1c3-bf9d-401e-9af5-777459408f4e
-# ╠═f3d6fb56-8931-47be-913c-7bff0b49ce79
+# ╟─f3d6fb56-8931-47be-913c-7bff0b49ce79
 # ╟─a6454582-5c1d-4468-be36-ea8c87b30b36
 # ╟─e3185dda-057f-49a5-9ec3-6dbe056f3a12
+# ╟─bfcfcc44-13ad-48ab-97be-2c76baf8f346
 # ╟─eb7ecf2b-ff46-4b66-ba4c-2c3c50eb98fc
 # ╟─c7ba8753-ec1a-4075-be46-e10dd72f0b54
 # ╟─00000000-0000-0000-0000-000000000001
