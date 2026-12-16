@@ -9,7 +9,6 @@
 
 > # Check out our interactive lecture material on [computationalthinking.mit.edu](https://computationalthinking.mit.edu)!
 
-Fall 2026 course page, under construction.
 
 - **Instructor:** Alan Edelman
 - **Cross-listed as:** 1.C25/6.C25/12.C25/16.C25/18.C25/22.C25
